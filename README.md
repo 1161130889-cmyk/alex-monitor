@@ -6,18 +6,18 @@
 
 | 系统 | 下载 |
 | --- | --- |
-| Windows 11 x64 | [Windows 0.2 · ZIP](https://github.com/1161130889-cmyk/alex-monitor/releases/download/v0.1.0/Alex-Monitor-0.2-Windows-x64.zip) |
+| Windows 11 x64 | [Windows 0.2.1 · ZIP](https://github.com/1161130889-cmyk/alex-monitor/releases/download/v0.1.0/Alex-Monitor-0.2.1-Windows-x64.zip) |
 | macOS 14 或更新版本 · Apple 芯片 | [Mac 0.1.0 · ZIP](https://github.com/1161130889-cmyk/alex-monitor/releases/download/v0.1.0/Alex-Monitor-Preview.zip) |
 
 两个版本都能独立显示系统状态。LM 聊天需要在本机安装 [Ollama](https://ollama.com/download) 和本地模型。请下载上表中的 ZIP，跳过 GitHub 自动生成的 Source code。
 
-## Windows 0.2
+## Windows 0.2.1
 
-解压整个 ZIP，双击 **Alex Monitor.exe**。已包含 .NET 运行库。预览版尚未签名，Windows 可能提示无法验证发布者。请先确认下载来源。
+如果正在使用 0.2，请先退出旧版，再将新版解压到新文件夹。首次使用请解压整个 ZIP，双击 **Alex Monitor.exe**。已包含 .NET 运行库。预览版尚未签名，Windows 可能提示无法验证发布者。请先确认下载来源。
 
-右键打开「外观」切换浅色、深色或自定义背景。应用会记住配色、位置和置顶状态。点击网速查看趋势和磁盘空间。LM 中按 Ctrl+Enter 发送，按 Enter 换行。
+右键打开「外观」切换浅色、深色、实色或透明背景。选择「自定义背景」可用色块或色谱选色并预览。应用会记住配色、位置和置顶状态。点击网速查看趋势和磁盘空间。LM 中按 Ctrl+Enter 发送，按 Enter 换行。
 
-Windows ZIP SHA-256：`fc60d3bde222768aafd1d761b2959da849c8489218e7b2cfef0b4a950b975d1c`
+Windows ZIP SHA-256：`5629b4533fb0afd085402195c1a44edf5018e07678d1b04aaa9eeef4c1b4dcbf`
 
 ## Mac 0.1.0
 
