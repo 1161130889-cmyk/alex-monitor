@@ -6,18 +6,21 @@
 
 | 系统 | 下载 |
 | --- | --- |
-| Windows 11 x64 | [Windows 0.2.1 · ZIP](https://github.com/1161130889-cmyk/alex-monitor/releases/download/v0.1.0/Alex-Monitor-0.2.1-Windows-x64.zip) |
+| Windows 11 x64 | [Windows 0.3.1 · ZIP](https://github.com/1161130889-cmyk/alex-monitor/releases/download/v0.1.0/Alex-Monitor-0.3.1-Windows-x64.zip) |
 | macOS 14 或更新版本 · Apple 芯片 | [Mac 0.1.0 · ZIP](https://github.com/1161130889-cmyk/alex-monitor/releases/download/v0.1.0/Alex-Monitor-Preview.zip) |
 
 两个版本都能独立显示系统状态。LM 聊天需要在本机安装 [Ollama](https://ollama.com/download) 和本地模型。请下载上表中的 ZIP，跳过 GitHub 自动生成的 Source code。
 
-## Windows 0.2.1
+## Windows 0.3.1
 
-如果正在使用 0.2，请先退出旧版，再将新版解压到新文件夹。首次使用请解压整个 ZIP，双击 **Alex Monitor.exe**。已包含 .NET 运行库。预览版尚未签名，Windows 可能提示无法验证发布者。请先确认下载来源。
+升级前请退出旧版。将整个 ZIP 解压到新文件夹，双击 **Alex Monitor.exe**。程序自带 .NET 运行库。预览版尚未签名，Windows 可能提示无法验证发布者，请先确认下载来源。
 
-右键打开「外观」切换浅色、深色、实色或透明背景。选择「自定义背景」可用色块或色谱选色并预览。应用会记住配色、位置和置顶状态。点击网速查看趋势和磁盘空间。LM 中按 Ctrl+Enter 发送，按 Enter 换行。
+- **调整面板**　拖动标题移动，拖动右下角缩放。右键可重命名、恢复默认大小，或在「显示组件」中选择 CPU、内存、电量、网速和 LM。
+- **外观和显示**　右键打开「外观」选择透明背景或自定义配色。首次使用时其他窗口可以盖住面板。升级会保留原有设置，右键可取消置顶或自动隐藏。
+- **找回面板**　开启「切换到其他应用时自动隐藏」后，单击系统托盘中的 Alex Monitor 图标即可恢复。看不到图标时，先点任务栏右下角的上箭头。
+- **查看详情和聊天**　点击网速查看趋势和磁盘空间。打开 LM，点「刷新」选择本地模型。Ctrl+Enter 发送，Enter 换行。
 
-Windows ZIP SHA-256：`5629b4533fb0afd085402195c1a44edf5018e07678d1b04aaa9eeef4c1b4dcbf`
+Windows ZIP SHA-256：`9253ef59afa8ddd27fd662fa9875ac4bccc54eebd685dc700df0f701a3b86038`
 
 ## Mac 0.1.0
 
